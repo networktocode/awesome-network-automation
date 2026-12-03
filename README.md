@@ -409,6 +409,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [NetCopa](https://github.com/cidrblock/netcopa) - Network device configuration parser ("industry standard" -> YAML converter).
 - [NetTowel](https://github.com/InfrastructureAsCode-ch/nettowel) - Collection of useful network automation functions for the CLI.
 - [OSPF Watcher](https://github.com/Vadims06/ospfwatcher) - Tracks OSPF topology changes by establishing a GRE tunnel with network devices via a history diagram.
+- [PeeringDB ISP Network ASN MCP](https://github.com/theluckystrike/peeringdb-isp-network-asn-mcp) - Open-source MCP server for querying PeeringDB ASN profiles, Internet exchanges, colocation facilities, peering ports, and telecom organizations without API keys (live endpoint at https://peeringdb-isp-network-asn-mcp.lipmichal.workers.dev/mcp).
 - [SwitchDesk](https://github.com/jaba0x/SwitchDesk) - Open-source desktop app (macOS, Windows) for Aruba AOS-CX, AOS-S/ProCurve and Instant On switches: dashboard, spanning-tree checks, VLANs, LLDP/CDP network map, config backups and firmware updates over SSH.
 - [Topolograph](https://github.com/Vadims06/topolograph) - Python-based Web tool for visualisation of OSPF/ISIS topologies and making a prediction of network behaviour in case of network's outage.
 
