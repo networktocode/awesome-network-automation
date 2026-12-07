@@ -348,6 +348,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
  - [Jinja2](http://jinja.pocoo.org/) - A full-featured template engine for Python.
  - [NAPALM](https://github.com/napalm-automation/napalm) - NAPALM (Network Automation and Programmability Abstraction Layer with Multivendor support) is a Python library that implements a set of functions to interact with different router vendor devices using a unified API.
  - [Need To Graph](https://github.com/dmulyalin/N2G) - A library to generate diagrams in yWorks GraphML, diagrams.net/draw.io or JSON formats using structured data or show commands output.
+ - [fast-ipaddress-cext](https://github.com/pjrpjr/fast-ipaddress-cext) - Zero-copy C99 CPython C-API drop-in for Python `ipaddress` (dual-stack IPv4/IPv6) & DIR-16-16 / Waldvogel LPM tables (3.5x-6.8x faster than C pytricia, 1,217x-2,851x faster than netaddr, 8 prebuilt wheels).
  - [netaddr](https://github.com/drkjam/netaddr) - Network address manipulation that supports a number of techniques (supernetting and subnetting).
  - [netip](https://github.com/yanet-platform/netip) - Fast IPv4/IPv6 address-set operations for Rust-based ACL and policy automation, with arbitrary masks, zero dependencies, and no allocator.
  - [Netmiko](https://github.com/ktbyers/netmiko) - Multi-vendor library to simplify Paramiko SSH connections to network devices.
