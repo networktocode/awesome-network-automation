@@ -410,6 +410,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [NetTowel](https://github.com/InfrastructureAsCode-ch/nettowel) - Collection of useful network automation functions for the CLI.
 - [network-xray](https://github.com/rclab-dev/network-xray) - Web UI that shows the live routing state of a containerlab or netlab lab with checks for lab exercises.
 - [OSPF Watcher](https://github.com/Vadims06/ospfwatcher) - Tracks OSPF topology changes by establishing a GRE tunnel with network devices via a history diagram.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 - [SwitchDesk](https://github.com/jaba0x/SwitchDesk) - Open-source desktop app (macOS, Windows) for Aruba AOS-CX, AOS-S/ProCurve and Instant On switches: dashboard, spanning-tree checks, VLANs, LLDP/CDP network map, config backups and firmware updates over SSH.
 - [Topolograph](https://github.com/Vadims06/topolograph) - Python-based Web tool for visualisation of OSPF/ISIS topologies and making a prediction of network behaviour in case of network's outage.
 - [YTS Terminal Manager](https://yts-hub.com/terminal-manager.html) - Windows/Linux terminal for network engineers with a Python automation API.
