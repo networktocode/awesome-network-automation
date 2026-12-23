@@ -507,6 +507,7 @@ models that enable capacity planning, network optimization and what-if scenario 
 - [Rconfig](https://www.rconfig.com/) - Free, open source network device configuration management tool, customizable to your needs!
 - [Solarwinds](https://www.solarwinds.com/network-configuration-manager) - Automated network configuration and compliance management.
 - [Unimus](https://unimus.net) - Network-wide configuration search and config diff over time in an easy to use web GUI.
+- [WireGuard Manager](https://wg.vpnsmith.com/) - Hosted config manager for WireGuard servers and peers: automatic peer IP allocation per server, keys generated and stored encrypted, .conf and QR code export. Free tier for 1 server and 3 peers.
 
 # Books
 
