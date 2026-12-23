@@ -417,6 +417,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 ## Network Telemetry
 
 - [InfluxDB](https://www.influxdata.com/) - Made for developers to build time-series-based applications quickly and at scale.
+- [probectl](https://github.com/ctlplne/probectl) - Automates SNMP polling and gNMI subscriptions to collect interface counters and device health metrics from routers and switches.
 - [Prometheus](https://prometheus.io/) - Prometheus is an open-source systems monitoring and alerting toolkit originally built at SoundCloud.
 - [Telegraf](https://www.influxdata.com/time-series-platform/telegraf/) - Telegraf is the open source server agent to help you collect metrics from your stacks, sensors, and systems.
 - [Grafana](https://grafana.com/) - An open source observability platform.
