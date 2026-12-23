@@ -408,7 +408,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [netconan](https://github.com/intentionet/netconan) - Network Configuration Anonymizer
 - [NetCopa](https://github.com/cidrblock/netcopa) - Network device configuration parser ("industry standard" -> YAML converter).
 - [NetTowel](https://github.com/InfrastructureAsCode-ch/nettowel) - Collection of useful network automation functions for the CLI.
-- [Networka](https://github.com/narrowin/networka) - Multi-vendor CLI and Python library to run commands across network devices, roll out firmware upgrades, test changes in labs, and check network state before and after changes.
+- [Networka](https://github.com/narrowin/networka) - Network automation CLI: run commands, check intent, test changes in a lab and upgrade with checks.
 - [network-xray](https://github.com/rclab-dev/network-xray) - Web UI that shows the live routing state of a containerlab or netlab lab with checks for lab exercises.
 - [OSPF Watcher](https://github.com/Vadims06/ospfwatcher) - Tracks OSPF topology changes by establishing a GRE tunnel with network devices via a history diagram.
 - [SwitchDesk](https://github.com/jaba0x/SwitchDesk) - Open-source desktop app (macOS, Windows) for Aruba AOS-CX, AOS-S/ProCurve and Instant On switches: dashboard, spanning-tree checks, VLANs, LLDP/CDP network map, config backups and firmware updates over SSH.
