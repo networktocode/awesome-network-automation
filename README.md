@@ -411,6 +411,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [NetTowel](https://github.com/InfrastructureAsCode-ch/nettowel) - Collection of useful network automation functions for the CLI.
 - [Networka](https://github.com/narrowin/networka) - Network automation CLI: run commands, check intent, test changes in a lab and upgrade with checks.
 - [network-xray](https://github.com/rclab-dev/network-xray) - Web UI that shows the live routing state of a containerlab or netlab lab with checks for lab exercises.
+- [NoctHost Looking Glass](https://nocthost.com/looking-glass) - Free online BGP, ping, traceroute, and MTR diagnostic tool for inspecting network routing and latency from European PoPs (AS218109).
 - [OSPF Watcher](https://github.com/Vadims06/ospfwatcher) - Tracks OSPF topology changes by establishing a GRE tunnel with network devices via a history diagram.
 - [SwitchDesk](https://github.com/jaba0x/SwitchDesk) - Open-source desktop app (macOS, Windows) for Aruba AOS-CX, AOS-S/ProCurve and Instant On switches: dashboard, spanning-tree checks, VLANs, LLDP/CDP network map, config backups and firmware updates over SSH.
 - [Topolograph](https://github.com/Vadims06/topolograph) - Python-based Web tool for visualisation of OSPF/ISIS topologies and making a prediction of network behaviour in case of network's outage.
