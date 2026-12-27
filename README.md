@@ -404,6 +404,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [Drawthe.net](https://github.com/cidrblock/drawthe.net) - Draw network diagrams described in YAML files.
 - [IS-IS Watcher](https://github.com/Vadims06/isiswatcher) - Tracks IS-IS topology changes by establishing a GRE tunnel with network devices via a history diagram.
 - [MikroTik MCP](https://github.com/mikrotik-mcp/mikrotik-mcp) - Test RouterOS firewall changes against offline exports, compare configuration snapshots, and inspect live routes over SSH from an MCP client.
+- [MyXterm](https://github.com/adramelech/MyXterm) - Open-source SSH, serial and Telnet client for macOS, Windows and Linux that runs a command on many hosts, sends input to several device sessions at once and supports legacy SSH algorithms per session.
 - [napalm-logs](https://github.com/napalm-automation/napalm-logs) - Cross-vendor normalisation for network syslog messages, following the OpenConfig and IETF YANG models.
 - [Network-Conditions-Emulator](https://github.com/marty90/Network-Conditions-Emulator) - Artificially limit bandwidth, delay and loss rate on selected interfaces.
 - [netconan](https://github.com/intentionet/netconan) - Network Configuration Anonymizer
