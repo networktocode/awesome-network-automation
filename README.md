@@ -358,6 +358,8 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
  - [SEC - Simple Event Correlator](https://simple-evcorr.github.io/) - SEC is an event correlation tool for advanced event processing which can be harnessed for event log monitoring, for network and security management, for fraud detection, and for any other task which involves event correlation.
  - [Template Text Parser](https://github.com/dmulyalin/ttp) - CLI tool and Python module for parsing semi-structured text into structured data. Similar syntax to Jinja templating, but in reverse. TTP Templates [collection](https://github.com/dmulyalin/ttp_templates).
  - [TextFSM](https://github.com/google/textfsm) - Python module for parsing semi-structured text into Python tables.
+ - [trishul-smi](https://github.com/tosumitdhaka/trishul-smi) - Permissive SMIv1/SMIv2 MIB compiler to JSON IR v1.1 and SARIF 2.1.0 linter (Python and Rust).
+ - [trishul-snmp](https://github.com/tosumitdhaka/trishul-snmp) - Pure-Python asyncio SNMPv1/v2c/v3 client and CLI with zero Net-SNMP dependencies (also available in pure Rust).
  - [YAPYANG](https://github.com/nomios-opensource/yapyang) - Python package that helps translate YANG data models to Python.
 
 
@@ -414,6 +416,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [OSPF Watcher](https://github.com/Vadims06/ospfwatcher) - Tracks OSPF topology changes by establishing a GRE tunnel with network devices via a history diagram.
 - [SwitchDesk](https://github.com/jaba0x/SwitchDesk) - Open-source desktop app (macOS, Windows) for Aruba AOS-CX, AOS-S/ProCurve and Instant On switches: dashboard, spanning-tree checks, VLANs, LLDP/CDP network map, config backups and firmware updates over SSH.
 - [Topolograph](https://github.com/Vadims06/topolograph) - Python-based Web tool for visualisation of OSPF/ISIS topologies and making a prediction of network behaviour in case of network's outage.
+- [trishul-snmp-suite](https://github.com/tosumitdhaka/trishul-snmp-suite) - Zero-Net-SNMP Docker workbench for MIB browsing, SNMP device simulation, and trap replay.
 - [YTS Terminal Manager](https://yts-hub.com/terminal-manager.html) - Windows/Linux terminal for network engineers with a Python automation API.
 
 ## Network Telemetry
