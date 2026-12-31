@@ -408,6 +408,7 @@ Network Automation is a cross between the discipline of [Network Infrastructure]
 - [Network-Conditions-Emulator](https://github.com/marty90/Network-Conditions-Emulator) - Artificially limit bandwidth, delay and loss rate on selected interfaces.
 - [netconan](https://github.com/intentionet/netconan) - Network Configuration Anonymizer
 - [NetCopa](https://github.com/cidrblock/netcopa) - Network device configuration parser ("industry standard" -> YAML converter).
+- [net-path-probe](https://github.com/brigadirfound/net-path-probe) - Zero-dependency Python 3.10+ CLI for multi-protocol network path diagnostics (DNS TTL, ICMP, TCP/TLS 1.3, QUIC/UDP with reference cross-check, and Path MTU).
 - [NetTowel](https://github.com/InfrastructureAsCode-ch/nettowel) - Collection of useful network automation functions for the CLI.
 - [Networka](https://github.com/narrowin/networka) - Network automation CLI: run commands, check intent, test changes in a lab and upgrade with checks.
 - [network-xray](https://github.com/rclab-dev/network-xray) - Web UI that shows the live routing state of a containerlab or netlab lab with checks for lab exercises.
